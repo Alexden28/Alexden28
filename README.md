@@ -16,7 +16,7 @@ measured runtime and memory, a limitations section, and a Docker image that CI b
 - [**finllm-qa**](https://github.com/Alexden28/finllm-qa): fact-checks LLM-written financial
   commentary against SEC EDGAR and FRED data. Every number, direction word, period and company
   is traced back to the source. Four small open LLMs told to use only the facts
-  still contradicted the data in 68% of 1,068 commentaries; checker precision 88% in two hand audits.
+  still contradicted the data in 68% of 1,068 commentaries; checker precision 88% in two audits labelled with an AI assistant.
 - [**backtest-overfitting-lab**](https://github.com/Alexden28/backtest-overfitting-lab): how much of a
   backtest is luck? 512 industry momentum strategies on 96 years of data, tested with the deflated
   Sharpe ratio, the probability of backtest overfitting and a placebo search on random signals.
