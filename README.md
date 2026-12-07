@@ -12,7 +12,7 @@ measured runtime and memory, a limitations section, and a Docker image that CI b
 - [**earnings-tone-pipeline**](https://github.com/Alexden28/earnings-tone-pipeline) · [live dashboard](https://alexden28.github.io/earnings-tone-pipeline/):
   end to end from SEC filings to a backtest. A fine-tuned RoBERTa reads 256,620 sentences of 4,650 earnings
   releases: the market prices a change in tone within two days (+1.9% between the extreme fifths, t = 6.2),
-  and nothing is left to trade afterwards. The README shows what an independent review of the code changed.
+  and nothing is left to trade afterwards. The README shows what a review by AI agents changed before publishing.
 - [**finllm-qa**](https://github.com/Alexden28/finllm-qa): fact-checks LLM-written financial
   commentary against SEC EDGAR and FRED data. Every number, direction word, period and company
   is traced back to the source. Four small open LLMs told to use only the facts
